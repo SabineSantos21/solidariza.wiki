@@ -57,9 +57,14 @@ Além das tecnologias principais, o projeto utiliza ferramentas para aumentar a 
 ## **Arquitetura do Sistema**
 
 O **Solidariza** foi construído seguindo uma arquitetura de **três camadas** para promover organização, escalabilidade e manutenção facilitada. A arquitetura inclui os seguintes principais componentes:  
-1. **Frontend:** Desenvolvido em Angular.  
-2. **Backend:** API criada em .NET.  
+1. **Frontend:** Desenvolvido em Angular. 
+Framework completo, alta performance, componentização e suporte para interfaces ricas.
+
+2. **Backend:** API criada em .NET.
+Alta performance, segurança integrada, compatibilidade com Azure e APIs REST modernas.
+  
 3. **Banco de Dados:** MySQL para armazenamento relacional dos dados.
+Estrutura relacional, confiabilidade e integração fácil com o backend.
 
 ```text
 Frontend (Angular) <-> Backend (.NET API) <-> Banco de Dados (MySQL)
